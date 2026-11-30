@@ -1,8 +1,8 @@
-version: 1.3.27
+version: 1.3.28
 files:
-  - url: "https://github.com/Dipak1533/systemile-installers/releases/download/release-2026-11-25T19-52-57-210Z/Shop-Systemile-1.3.27-win10-ia32.exe"
-    sha512: XQZ6jvbyLY5qr3xWe3DeEQ8YnesFMMvCbKwJy8jgqlSY7EYPBsKFpVTRZm782ARZNrWtCQaD07L2esAocVqq7Q==
-    size: 100172361
-path: "https://github.com/Dipak1533/systemile-installers/releases/download/release-2026-11-25T19-52-57-210Z/Shop-Systemile-1.3.27-win10-ia32.exe"
-sha512: XQZ6jvbyLY5qr3xWe3DeEQ8YnesFMMvCbKwJy8jgqlSY7EYPBsKFpVTRZm782ARZNrWtCQaD07L2esAocVqq7Q==
-releaseDate: "2026-11-25T19:52:59.937Z"
+  - url: "https://github.com/Dipak1533/systemile-installers/releases/download/release-2026-11-30T22-03-25-248Z/Shop-Systemile-1.3.28-win10-ia32.exe"
+    sha512: SyVwvEXVS5ovSC3Y6dnOBdrDor2rZt+82lCj2kYIk4wzsdkTdOgJTg4E6WWjy65O1pTIZr2JkQJXGjvJvfLppg==
+    size: 100178083
+path: "https://github.com/Dipak1533/systemile-installers/releases/download/release-2026-11-30T22-03-25-248Z/Shop-Systemile-1.3.28-win10-ia32.exe"
+sha512: SyVwvEXVS5ovSC3Y6dnOBdrDor2rZt+82lCj2kYIk4wzsdkTdOgJTg4E6WWjy65O1pTIZr2JkQJXGjvJvfLppg==
+releaseDate: "2026-11-30T22:03:27.723Z"
