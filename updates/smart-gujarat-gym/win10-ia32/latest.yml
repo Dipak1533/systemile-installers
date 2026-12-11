@@ -1,8 +1,8 @@
-version: 0.1.18
+version: 0.1.19
 files:
-  - url: "https://github.com/Dipak1533/systemile-installers/releases/download/release-2026-11-16T21-44-35-889Z/Gym-Systemile-0.1.18-win10-ia32.exe"
-    sha512: qm/tq6Mppqsr+HuExVOHepGbhUB8CfaxNF57vdsK6ljZgSNYdqUNa/1fHqTEC4l05X8JIHQiM+0c/MoqT4q7ew==
-    size: 96330961
-path: "https://github.com/Dipak1533/systemile-installers/releases/download/release-2026-11-16T21-44-35-889Z/Gym-Systemile-0.1.18-win10-ia32.exe"
-sha512: qm/tq6Mppqsr+HuExVOHepGbhUB8CfaxNF57vdsK6ljZgSNYdqUNa/1fHqTEC4l05X8JIHQiM+0c/MoqT4q7ew==
-releaseDate: "2026-11-16T21:44:43.782Z"
+  - url: "https://github.com/Dipak1533/systemile-installers/releases/download/release-2026-12-11T10-53-05-097Z/Gym-Systemile-0.1.19-win10-ia32.exe"
+    sha512: tA0AFq+DcZ868GOosVvItdUEKWXav76jcnMmr/Kk+lOUdK5AqtQhVCFpWtKvmBbf6GuRh1KOtGnkQBrGGHGIuQ==
+    size: 96330720
+path: "https://github.com/Dipak1533/systemile-installers/releases/download/release-2026-12-11T10-53-05-097Z/Gym-Systemile-0.1.19-win10-ia32.exe"
+sha512: tA0AFq+DcZ868GOosVvItdUEKWXav76jcnMmr/Kk+lOUdK5AqtQhVCFpWtKvmBbf6GuRh1KOtGnkQBrGGHGIuQ==
+releaseDate: "2026-12-11T10:53:39.881Z"

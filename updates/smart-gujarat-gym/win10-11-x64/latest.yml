@@ -1,8 +1,8 @@
-version: 0.1.18
+version: 0.1.19
 files:
-  - url: "https://github.com/Dipak1533/systemile-installers/releases/download/release-2026-11-16T21-44-35-889Z/Gym-Systemile-0.1.18-win10-11-x64.exe"
-    sha512: c8ZETpQf9gJw5sJJqYAp1oYAlQSO95Ff8KCMpbdVWxTk269y0EDzFPvgsYiZpQOSoHZBL05xJ6MCaDyeBe/Onw==
-    size: 110576524
-path: "https://github.com/Dipak1533/systemile-installers/releases/download/release-2026-11-16T21-44-35-889Z/Gym-Systemile-0.1.18-win10-11-x64.exe"
-sha512: c8ZETpQf9gJw5sJJqYAp1oYAlQSO95Ff8KCMpbdVWxTk269y0EDzFPvgsYiZpQOSoHZBL05xJ6MCaDyeBe/Onw==
-releaseDate: "2026-11-16T21:44:43.782Z"
+  - url: "https://github.com/Dipak1533/systemile-installers/releases/download/release-2026-12-11T10-53-05-097Z/Gym-Systemile-0.1.19-win10-11-x64.exe"
+    sha512: +W+OkIg2G4U8Do572EKa/6sx/oPpGNCdxgq7XIio4bOwupD+DSWkwsdkwX+/5EK4lK5r7yf3q9yCQwwu+Mniug==
+    size: 110576174
+path: "https://github.com/Dipak1533/systemile-installers/releases/download/release-2026-12-11T10-53-05-097Z/Gym-Systemile-0.1.19-win10-11-x64.exe"
+sha512: +W+OkIg2G4U8Do572EKa/6sx/oPpGNCdxgq7XIio4bOwupD+DSWkwsdkwX+/5EK4lK5r7yf3q9yCQwwu+Mniug==
+releaseDate: "2026-12-11T10:53:39.881Z"

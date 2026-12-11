@@ -1,8 +1,8 @@
-version: 0.1.23
+version: 0.1.24
 files:
-  - url: "https://github.com/Dipak1533/systemile-installers/releases/download/release-2026-10-24T01-00-27-729Z/Library-Systemile-0.1.23-win7-ia32.exe"
-    sha512: Ht0/n5uJz7d//lT3SPO4gbY1Jj4coFn/EVO3f7OniNulTJFjeC/NbgZ44xP3Aygn/wAekPOZ2SVt3tqyaDpiow==
-    size: 343404225
-path: "https://github.com/Dipak1533/systemile-installers/releases/download/release-2026-10-24T01-00-27-729Z/Library-Systemile-0.1.23-win7-ia32.exe"
-sha512: Ht0/n5uJz7d//lT3SPO4gbY1Jj4coFn/EVO3f7OniNulTJFjeC/NbgZ44xP3Aygn/wAekPOZ2SVt3tqyaDpiow==
-releaseDate: "2026-10-24T01:00:33.758Z"
+  - url: "https://github.com/Dipak1533/systemile-installers/releases/download/release-2026-12-11T10-53-05-097Z/Library-Systemile-0.1.24-win7-ia32.exe"
+    sha512: a/8OpclFNbU5eFCqs2AlbjF3BZZFyEq6YxF/qEjIRCplXa9bhvc9j27plmY66up4FxK2PFPT5ju4b4MOqSzamg==
+    size: 343404125
+path: "https://github.com/Dipak1533/systemile-installers/releases/download/release-2026-12-11T10-53-05-097Z/Library-Systemile-0.1.24-win7-ia32.exe"
+sha512: a/8OpclFNbU5eFCqs2AlbjF3BZZFyEq6YxF/qEjIRCplXa9bhvc9j27plmY66up4FxK2PFPT5ju4b4MOqSzamg==
+releaseDate: "2026-12-11T10:53:39.886Z"

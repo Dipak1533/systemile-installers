@@ -1,8 +1,8 @@
-version: 0.1.23
+version: 0.1.24
 files:
-  - url: "https://github.com/Dipak1533/systemile-installers/releases/download/release-2026-10-24T01-00-27-729Z/Library-Systemile-0.1.23-win10-ia32.exe"
-    sha512: cpxIAQmKr3AThNgQ+VQm1eQsZkmD+U1W6579FpybCEoDMOmphY3qf1gwUs+NL/qUG/LVRbxXkS41QeSJfejizA==
-    size: 363322127
-path: "https://github.com/Dipak1533/systemile-installers/releases/download/release-2026-10-24T01-00-27-729Z/Library-Systemile-0.1.23-win10-ia32.exe"
-sha512: cpxIAQmKr3AThNgQ+VQm1eQsZkmD+U1W6579FpybCEoDMOmphY3qf1gwUs+NL/qUG/LVRbxXkS41QeSJfejizA==
-releaseDate: "2026-10-24T01:00:33.758Z"
+  - url: "https://github.com/Dipak1533/systemile-installers/releases/download/release-2026-12-11T10-53-05-097Z/Library-Systemile-0.1.24-win10-ia32.exe"
+    sha512: LGFnFOl1PdVx1tA2ntd51rOa4YSpCZx8BN4hq0PQ8gKktv2RXhE2CEOZRv63YQv6/ntQoZmCbY14LqxzwBUlVA==
+    size: 363321699
+path: "https://github.com/Dipak1533/systemile-installers/releases/download/release-2026-12-11T10-53-05-097Z/Library-Systemile-0.1.24-win10-ia32.exe"
+sha512: LGFnFOl1PdVx1tA2ntd51rOa4YSpCZx8BN4hq0PQ8gKktv2RXhE2CEOZRv63YQv6/ntQoZmCbY14LqxzwBUlVA==
+releaseDate: "2026-12-11T10:53:39.886Z"

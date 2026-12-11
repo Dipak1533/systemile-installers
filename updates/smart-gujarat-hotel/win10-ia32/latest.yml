@@ -1,8 +1,8 @@
-version: 0.1.18
+version: 0.1.19
 files:
-  - url: "https://github.com/Dipak1533/systemile-installers/releases/download/release-2026-11-16T21-44-35-889Z/Hotel-Systemile-0.1.18-win10-ia32.exe"
-    sha512: nH9VCTHRREZpnvGsFYZpy6gdw39pHvsv7geiDgFXlac6mUiqAeth+mGDYnwns00twaFEKPCbrn0YQ1Sfcb88Zg==
-    size: 96019031
-path: "https://github.com/Dipak1533/systemile-installers/releases/download/release-2026-11-16T21-44-35-889Z/Hotel-Systemile-0.1.18-win10-ia32.exe"
-sha512: nH9VCTHRREZpnvGsFYZpy6gdw39pHvsv7geiDgFXlac6mUiqAeth+mGDYnwns00twaFEKPCbrn0YQ1Sfcb88Zg==
-releaseDate: "2026-11-16T21:44:43.784Z"
+  - url: "https://github.com/Dipak1533/systemile-installers/releases/download/release-2026-12-11T10-53-05-097Z/Hotel-Systemile-0.1.19-win10-ia32.exe"
+    sha512: to7zYzZZkjcv6qaiAYm5QlbDqzGe5GSsp576Xz2UNyy06PxC6jHJPSBqX1Ab0mZYBCijPUG11QktM51eW1qpdQ==
+    size: 96018788
+path: "https://github.com/Dipak1533/systemile-installers/releases/download/release-2026-12-11T10-53-05-097Z/Hotel-Systemile-0.1.19-win10-ia32.exe"
+sha512: to7zYzZZkjcv6qaiAYm5QlbDqzGe5GSsp576Xz2UNyy06PxC6jHJPSBqX1Ab0mZYBCijPUG11QktM51eW1qpdQ==
+releaseDate: "2026-12-11T10:53:39.883Z"
