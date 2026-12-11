@@ -1,8 +1,8 @@
-version: 0.2.4
+version: 0.2.5
 files:
-  - url: "https://github.com/Dipak1533/systemile-installers/releases/download/release-restaurant-0.2.4-2026-11-16T21-48-37-716Z/Restaurant-Systemile-0.2.4-x64.exe"
-    sha512: 273DCocYm5lgWgTILMnlb/kDPO54Q7cbBREsY0LXyoCdiUZjE6ISufS48JYT8fjO6yBLRJUQVZtQvjfyNWVF7A==
-    size: 112306157
-path: "https://github.com/Dipak1533/systemile-installers/releases/download/release-restaurant-0.2.4-2026-11-16T21-48-37-716Z/Restaurant-Systemile-0.2.4-x64.exe"
-sha512: 273DCocYm5lgWgTILMnlb/kDPO54Q7cbBREsY0LXyoCdiUZjE6ISufS48JYT8fjO6yBLRJUQVZtQvjfyNWVF7A==
-releaseDate: "2026-11-16T21:48:37.849Z"
+  - url: "https://github.com/Dipak1533/systemile-installers/releases/download/release-restaurant-0.2.5-2026-12-11T10-46-53-123Z/Restaurant-Systemile-0.2.5-x64.exe"
+    sha512: ku49Q4zdn+AWfGBBZQMNKuXQqHrcN5ZK2iMZ1mRD48rp8jO8ThsH+2kRIKzurCtIYMgz0GqI321AANVPIw6Trg==
+    size: 112305792
+path: "https://github.com/Dipak1533/systemile-installers/releases/download/release-restaurant-0.2.5-2026-12-11T10-46-53-123Z/Restaurant-Systemile-0.2.5-x64.exe"
+sha512: ku49Q4zdn+AWfGBBZQMNKuXQqHrcN5ZK2iMZ1mRD48rp8jO8ThsH+2kRIKzurCtIYMgz0GqI321AANVPIw6Trg==
+releaseDate: "2026-12-11T10:46:53.287Z"
